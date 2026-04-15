@@ -1,0 +1,37 @@
+*{
+
+animation: slideIn 2s ease-in-out 1s infinite alternate forwards;
+
+}
+body{
+    margin:0;
+    padding:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height: 90vh;
+}
+div{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:20vh;
+    width: 20vh;
+    border-radius:2.5vh;
+}
+h1{
+    font-size: 60px;
+    font: sans-serif;
+}
+button{
+    height: 350px;
+    width: 150px;
+    font-weight:bold ;
+    font-size: 24px;
+    border-radius:30px;
+    border:none;
+    background: #e4e4e4;
+    box-shadow:15px 15px 30px #00000050;
+    
+}
